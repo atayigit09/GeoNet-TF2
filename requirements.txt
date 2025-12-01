@@ -1,0 +1,10 @@
+tensorflow>=2.12.0
+tf-slim>=1.1.0
+numpy
+scipy
+opencv-python
+pillow
+matplotlib
+absl-py
+imageio
+joblib
